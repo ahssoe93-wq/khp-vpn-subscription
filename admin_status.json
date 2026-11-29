@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 00:58 UTC",
+  "updated_at": "2026-11-29 01:05 UTC",
   "servers": {
     "SG": {
       "status": "up",
@@ -8,9 +8,9 @@
       "free_key": "KHP-FREE-APP-SG___25_11_2027"
     },
     "JP": {
-      "status": "down",
-      "online": null,
-      "total": null,
+      "status": "up",
+      "online": 4,
+      "total": 10,
       "free_key": "KHP-FREE-APP-JP___25_11_2027"
     },
     "TH": {
