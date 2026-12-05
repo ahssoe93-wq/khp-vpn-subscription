@@ -1,23 +1,26 @@
 {
-  "updated_at": "2026-12-05 08:28 UTC",
+  "updated_at": "2026-12-05 08:29 UTC",
   "servers": {
     "SG": {
-      "status": "down",
-      "online": null,
-      "total": null,
-      "free_key": "KHP-FREE-APP-SG___25_11_2027"
+      "status": "up",
+      "online": 2,
+      "total": 18,
+      "free_key": "KHP-VPN2-SG__10_12_2026",
+      "used_gb": 0.0
     },
     "JP": {
-      "status": "down",
-      "online": null,
-      "total": null,
-      "free_key": "KHP-FREE-APP-JP___25_11_2027"
+      "status": "up",
+      "online": 2,
+      "total": 6,
+      "free_key": "KHP-VPN2-JP__10_12_2026",
+      "used_gb": 0.0
     },
     "TH": {
-      "status": "down",
+      "status": "up",
       "online": null,
-      "total": null,
-      "free_key": "KHP-FREE-APP-TH___25_11_2027"
+      "total": 167,
+      "free_key": "KHP-VPN2-TH__10_12_2026",
+      "used_gb": 0.01
     }
   }
 }
