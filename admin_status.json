@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:58 UTC",
+  "updated_at": "2026-12-07 06:28 UTC",
   "servers": {
     "SG": {
       "status": "up",
@@ -20,7 +20,7 @@
       "online": null,
       "total": 180,
       "free_key": "KHP-VPN2-TH__10_12_2026",
-      "used_gb": 0.92
+      "used_gb": 0.93
     }
   }
 }
