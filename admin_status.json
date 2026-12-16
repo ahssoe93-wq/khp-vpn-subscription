@@ -1,21 +1,19 @@
 {
-  "updated_at": "2026-12-16 20:58 UTC",
+  "updated_at": "2026-12-16 21:28 UTC",
   "servers": {
     "SG": {
       "status": "down",
       "online": null,
       "total": null,
       "free_key": "KHP-VPN2-SG__10_12_2026",
-      "used_gb": null,
-      "reason": "free key not found on panel (expired 2026-12-10)"
+      "used_gb": null
     },
     "JP": {
       "status": "down",
       "online": null,
       "total": null,
       "free_key": "KHP-VPN2-JP__10_12_2026",
-      "used_gb": null,
-      "reason": "free key not found on panel (expired 2026-12-10)"
+      "used_gb": null
     },
     "TH": {
       "status": "down",
